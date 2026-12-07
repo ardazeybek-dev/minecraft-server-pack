@@ -5,6 +5,8 @@ so the server can push it to every player via `resource-pack=` in `server.proper
 
 Download: https://ardazeybek-dev.github.io/minecraft-server-pack/pack.zip
 
+Current SHA-1: `ca49e8b84599e93b6f4cc7d198ac6226c1b78f8a` (copy it into `resource-pack-sha1`).
+
 ## Contents
 
 | Part | Source | License |
