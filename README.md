@@ -15,6 +15,18 @@ Current SHA-1: `ca49e8b84599e93b6f4cc7d198ac6226c1b78f8a` (copy it into `resourc
 
 The pack is unmodified except for `pack.mcmeta`. Resource pack format 84.
 
+## Server setup
+
+Paste these lines into `server.properties` and restart the server:
+
+```properties
+resource-pack=https://ardazeybek-dev.github.io/minecraft-server-pack/pack.zip
+resource-pack-sha1=ca49e8b84599e93b6f4cc7d198ac6226c1b78f8a
+require-resource-pack=false
+```
+
+Set `require-resource-pack=true` to kick players who decline the pack.
+
 ## Updating
 
 1. Replace `pack.zip`, commit and push.
